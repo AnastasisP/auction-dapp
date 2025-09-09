@@ -2,8 +2,8 @@ Auction DApp – React Frontend
 
 Περίληψη
 Ελαφρύ frontend σε React + Web3.js για το smart contract "AuctionPlatform" στο Sepolia. Υποστηρίζει create/bid/cancel/fulfill/claim/withdraw και admin ενέργειες (ban, changeOwner, destroy). Event‑driven συγχρονισμός, χωρίς setInterval.
-
-Σημαντικές διευθύνσεις
+ 
+Διευθύνσεις
 Contract (Sepolia): 0x3018D40F7fA34b59747E3a34AF48029EB2F86c0c
 Owner:          0xaE39a26417fd1A068C62E15b89A2F049B60F1170
 Static Owner:   0x153def4355E823dCB0FC7c76efe942BefCa86477
