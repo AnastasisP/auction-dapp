@@ -1,4 +1,4 @@
-Auction DApp – React Frontend (Quick README)
+Auction DApp – React Frontend 
 
 Περίληψη
 Ελαφρύ frontend σε React + Web3.js για το smart contract "AuctionPlatform" στο Sepolia. Υποστηρίζει create/bid/cancel/fulfill/claim/withdraw και admin ενέργειες (ban, changeOwner, destroy). Event‑driven συγχρονισμός, χωρίς setInterval.
