@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/auction-dapp/static/js/main.d6cecd4e.js",
+    "index.html": "/auction-dapp/index.html",
+    "main.d6cecd4e.js.map": "/auction-dapp/static/js/main.d6cecd4e.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.d6cecd4e.js"
+  ]
+}
